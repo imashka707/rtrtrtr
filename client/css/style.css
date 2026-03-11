@@ -1,0 +1,26 @@
+/* Основной контейнер */
+body { font-family: sans-serif; display: flex; flex-direction: column; height: 95vh; }
+
+#messages { 
+    list-style-type: none; 
+    margin: 0; 
+    padding: 20px; 
+    flex-grow: 1; 
+    overflow-y: auto; /* Прокрутка, если сообщений много */
+}
+
+#messages li { 
+    padding: 8px 12px; 
+    margin-bottom: 10px; 
+    border-radius: 15px; 
+    max-width: 70%; 
+    background: #e1ffc7; /* Цвет фона сообщения */
+}
+
+/* Стилизация ввода */
+.input-area { display: flex; gap: 10px; padding: 10px; }
+#input { flex-grow: 1; padding: 10px; }
+
+/* Дифференциация сообщений */
+.my-message { align-self: flex-end; background: #0084ff !important; color: white; }
+.other-message { align-self: flex-start; background: #f0f0f0; }
